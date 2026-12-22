@@ -52,3 +52,12 @@ GitHub deposundaki deney dosyalari, gercek VMware olcumlerinin
 hassas alanlari cikartilmis paylasim kopyalaridir.
 Olcum sureleri, prob sayilari ve butunluk kontrol sonuclari korunmustur.
 Orijinal deney kayitlari yerel laboratuvarda saklanmaktadir.
+
+## Canli Uygulama
+
+FirewallDR Lab uygulamasini herhangi bir kurulum yapmadan
+tarayiciniz uzerinden kullanabilirsiniz.
+
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://firewalldr-lab.streamlit.app/)
+
+https://firewalldr-lab.streamlit.app/
