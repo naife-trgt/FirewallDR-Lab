@@ -1,0 +1,12 @@
+﻿{
+    "experiment":  "DR-03",
+    "run_id":  "20261220_024923_376263",
+    "status":  "RECOVERY_CONFIRMED",
+    "total_probes":  836,
+    "successful_probes":  71,
+    "failed_probes":  765,
+    "baseline_ready":  true,
+    "observed_outage_seconds":  765.996995,
+    "detection_to_confirmed_recovery_seconds":  767.926987,
+    "last_healthy_to_first_failure_seconds":  1.994134
+}

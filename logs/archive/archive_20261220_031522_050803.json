@@ -1,0 +1,198 @@
+﻿{
+    "total_backups":  10,
+    "passed":  10,
+    "failed":  0,
+    "pending":  0,
+    "results":  [
+                    {
+                        "status":  "PASSED",
+                        "checks":  {
+                                       "filename_match":  true,
+                                       "size_match":  true,
+                                       "sha256_match":  true,
+                                       "encrypted_format":  true,
+                                       "source_status":  true,
+                                       "source_tls_verified":  true,
+                                       "source_integrity_verified":  true,
+                                       "ready_protocol":  true,
+                                       "ready_backup_filename":  true,
+                                       "ready_backup_size":  true,
+                                       "ready_backup_sha256":  true,
+                                       "ready_metadata_filename":  true,
+                                       "ready_metadata_size":  true,
+                                       "ready_metadata_sha256":  true
+                                   }
+                    },
+                    {
+                        "status":  "PASSED",
+                        "checks":  {
+                                       "filename_match":  true,
+                                       "size_match":  true,
+                                       "sha256_match":  true,
+                                       "encrypted_format":  true,
+                                       "source_status":  true,
+                                       "source_tls_verified":  true,
+                                       "source_integrity_verified":  true,
+                                       "ready_protocol":  true,
+                                       "ready_backup_filename":  true,
+                                       "ready_backup_size":  true,
+                                       "ready_backup_sha256":  true,
+                                       "ready_metadata_filename":  true,
+                                       "ready_metadata_size":  true,
+                                       "ready_metadata_sha256":  true
+                                   }
+                    },
+                    {
+                        "status":  "PASSED",
+                        "checks":  {
+                                       "filename_match":  true,
+                                       "size_match":  true,
+                                       "sha256_match":  true,
+                                       "encrypted_format":  true,
+                                       "source_status":  true,
+                                       "source_tls_verified":  true,
+                                       "source_integrity_verified":  true,
+                                       "ready_protocol":  true,
+                                       "ready_backup_filename":  true,
+                                       "ready_backup_size":  true,
+                                       "ready_backup_sha256":  true,
+                                       "ready_metadata_filename":  true,
+                                       "ready_metadata_size":  true,
+                                       "ready_metadata_sha256":  true
+                                   }
+                    },
+                    {
+                        "status":  "PASSED",
+                        "checks":  {
+                                       "filename_match":  true,
+                                       "size_match":  true,
+                                       "sha256_match":  true,
+                                       "encrypted_format":  true,
+                                       "source_status":  true,
+                                       "source_tls_verified":  true,
+                                       "source_integrity_verified":  true,
+                                       "ready_protocol":  true,
+                                       "ready_backup_filename":  true,
+                                       "ready_backup_size":  true,
+                                       "ready_backup_sha256":  true,
+                                       "ready_metadata_filename":  true,
+                                       "ready_metadata_size":  true,
+                                       "ready_metadata_sha256":  true
+                                   }
+                    },
+                    {
+                        "status":  "PASSED",
+                        "checks":  {
+                                       "filename_match":  true,
+                                       "size_match":  true,
+                                       "sha256_match":  true,
+                                       "encrypted_format":  true,
+                                       "source_status":  true,
+                                       "source_tls_verified":  true,
+                                       "source_integrity_verified":  true,
+                                       "ready_protocol":  true,
+                                       "ready_backup_filename":  true,
+                                       "ready_backup_size":  true,
+                                       "ready_backup_sha256":  true,
+                                       "ready_metadata_filename":  true,
+                                       "ready_metadata_size":  true,
+                                       "ready_metadata_sha256":  true
+                                   }
+                    },
+                    {
+                        "status":  "PASSED",
+                        "checks":  {
+                                       "filename_match":  true,
+                                       "size_match":  true,
+                                       "sha256_match":  true,
+                                       "encrypted_format":  true,
+                                       "source_status":  true,
+                                       "source_tls_verified":  true,
+                                       "source_integrity_verified":  true,
+                                       "ready_protocol":  true,
+                                       "ready_backup_filename":  true,
+                                       "ready_backup_size":  true,
+                                       "ready_backup_sha256":  true,
+                                       "ready_metadata_filename":  true,
+                                       "ready_metadata_size":  true,
+                                       "ready_metadata_sha256":  true
+                                   }
+                    },
+                    {
+                        "status":  "PASSED",
+                        "checks":  {
+                                       "filename_match":  true,
+                                       "size_match":  true,
+                                       "sha256_match":  true,
+                                       "encrypted_format":  true,
+                                       "source_status":  true,
+                                       "source_tls_verified":  true,
+                                       "source_integrity_verified":  true,
+                                       "ready_protocol":  true,
+                                       "ready_backup_filename":  true,
+                                       "ready_backup_size":  true,
+                                       "ready_backup_sha256":  true,
+                                       "ready_metadata_filename":  true,
+                                       "ready_metadata_size":  true,
+                                       "ready_metadata_sha256":  true
+                                   }
+                    },
+                    {
+                        "status":  "PASSED",
+                        "checks":  {
+                                       "filename_match":  true,
+                                       "size_match":  true,
+                                       "sha256_match":  true,
+                                       "encrypted_format":  true,
+                                       "source_status":  true,
+                                       "source_tls_verified":  true,
+                                       "source_integrity_verified":  true,
+                                       "ready_protocol":  true,
+                                       "ready_backup_filename":  true,
+                                       "ready_backup_size":  true,
+                                       "ready_backup_sha256":  true,
+                                       "ready_metadata_filename":  true,
+                                       "ready_metadata_size":  true,
+                                       "ready_metadata_sha256":  true
+                                   }
+                    },
+                    {
+                        "status":  "PASSED",
+                        "checks":  {
+                                       "filename_match":  true,
+                                       "size_match":  true,
+                                       "sha256_match":  true,
+                                       "encrypted_format":  true,
+                                       "source_status":  true,
+                                       "source_tls_verified":  true,
+                                       "source_integrity_verified":  true,
+                                       "ready_protocol":  true,
+                                       "ready_backup_filename":  true,
+                                       "ready_backup_size":  true,
+                                       "ready_backup_sha256":  true,
+                                       "ready_metadata_filename":  true,
+                                       "ready_metadata_size":  true,
+                                       "ready_metadata_sha256":  true
+                                   }
+                    },
+                    {
+                        "status":  "PASSED",
+                        "checks":  {
+                                       "filename_match":  true,
+                                       "size_match":  true,
+                                       "sha256_match":  true,
+                                       "encrypted_format":  true,
+                                       "source_status":  true,
+                                       "source_tls_verified":  true,
+                                       "source_integrity_verified":  true,
+                                       "ready_protocol":  true,
+                                       "ready_backup_filename":  true,
+                                       "ready_backup_size":  true,
+                                       "ready_backup_sha256":  true,
+                                       "ready_metadata_filename":  true,
+                                       "ready_metadata_size":  true,
+                                       "ready_metadata_sha256":  true
+                                   }
+                    }
+                ]
+}
